@@ -1,79 +1,316 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A short, adaptive opportunity scan for hospitality operators. Name the recurring pressure, protect what works, and identify one small first move.">
-  <title>Operator Opportunity Scan &middot; AI Lava</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌋</text></svg>">
-  <link rel="stylesheet" href="scan-styles.css">
-</head>
-<body class="scan-page">
-  <a class="skip-link" href="#app">Skip to the scan</a>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
-  <header class="scan-header">
-    <a class="brand" href="index.html" aria-label="AI Lava home">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span><b>AI LAVA</b><small>OPERATOR OPPORTUNITY SCAN</small></span>
-    </a>
-    <span id="testBadge" class="test-badge" hidden>TEST &middot; NO REAL CHANGE REQUESTED</span>
-    <button id="restartTop" class="text-button" type="button" hidden>Start over</button>
-  </header>
+<html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7KFlbXnNZ4SXBQ8Syz0xVAhrcBjrOH2dkMTYJtpp2b8='; style-src 'sha256-nmZm5nOhOMX8BSDhMRcHRQnFAeDvHpXtJDxCilhyTwk='; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="description" content="Find one practical move to test on your next restaurant shift. A private, adaptive scan from AI Lava."><meta name="color-scheme" content="dark"><link rel="icon" href="data:,"><title>Operator Opportunity Scan · AI Lava</title><style>:root{color-scheme:dark;--bg:#090706;--panel:#1b1511;--line:#48382d;--fg:#fbf3e7;--muted:#c6b7a7;--heat:#ff9858;--amber:#ffd397;--mono:ui-monospace,SFMono-Regular,Consolas,monospace;font:16px/1.48 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--fg)}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 90% 0,rgba(132,63,22,.17),transparent 42rem)}header,footer{width:min(1100px,calc(100% - 38px));margin:auto;display:flex;align-items:center;gap:1rem;border-bottom:1px solid var(--line);min-height:68px}.brand{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:var(--fg);text-decoration:none;font-weight:850;letter-spacing:.09em}.edition,.eyebrow,.card-meta,.test-line small,#stageName,footer,.question-number,.selection,.small{font:600 .72rem/1.5 var(--mono)}.edition{margin-left:auto;color:var(--muted)}button,a{touch-action:manipulation}button,summary{font:inherit;cursor:pointer}button{min-height:44px;border:0;color:inherit}.primary-button,.secondary,.quiet{font-size:1rem;font-weight:650;border-radius:9px;padding:.72rem 1.1rem}.primary-button{background:var(--heat);color:#1d0d04}.primary-button:hover:not(:disabled){background:#ffb379}.primary-button:disabled{background:#3d3229;color:#c7b7a9;cursor:not-allowed}.secondary{background:transparent;border:1px solid #826854}.quiet{background:transparent;text-decoration:underline;text-underline-offset:4px;color:var(--muted)}:focus-visible{outline:3px solid var(--amber);outline-offset:3px}.skip-link{position:absolute;z-index:20;left:12px;top:0;transform:translateY(-130%);padding:.8rem;background:var(--amber);color:#190e06}.skip-link:focus{transform:none}main{width:min(880px,calc(100% - 38px));margin:clamp(24px,5vh,56px) auto 4rem}footer{border:0;border-top:1px solid var(--line);justify-content:space-between;color:var(--muted)}.eyebrow,.card-meta,.test-line small,.question-number{color:var(--heat);text-transform:uppercase;letter-spacing:.1em}.eyebrow i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--heat);margin-right:.35rem}.eyebrow span{color:var(--muted)}#welcome{max-width:700px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.03;letter-spacing:-.048em;text-wrap:balance}#welcome h1{font-size:clamp(3.3rem,9vw,6.9rem);margin:1.25rem 0}h1 em{font-family:Georgia,serif;color:var(--heat);font-weight:500}.lede{font-size:clamp(1.05rem,2vw,1.4rem);max-width:53ch;color:var(--muted);margin-bottom:1.5rem}.small{color:var(--muted);margin-top:10px}.intro-note{margin-top:2rem;border-left:2px solid var(--heat);padding-left:1rem;color:var(--muted)}.intro-note b{color:var(--fg)}.journey,.card-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem}#stageDots{display:flex;gap:5px;margin:.5rem 0 1.3rem}#stageDots i{height:3px;background:#49392c;flex:1}#stageDots .active{background:var(--heat)}#stageDots .done{background:#c78951}#questionCard,.shift-card{background:linear-gradient(135deg,#251a13,var(--panel) 55%);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,40px)}#questionCard h3{font-size:clamp(1.65rem,3.6vw,2.85rem);margin:.55rem 0 .7rem}h1:focus,h3:focus{outline:none}.question-help,.privacy-note,.text-count,.keep p,#contact p,.snapshot-block p,.snapshot-block li,#safetyRoute p{color:var(--muted)}.question-help,.privacy-note{font-size:.95rem}.options{margin:1rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.option{background:#16110e;border:1px solid #594638;border-radius:9px;display:flex;align-items:center;gap:.75rem;padding:.65rem .85rem;text-align:left;line-height:1.28;font-size:1rem}.option::before{content:'';display:grid;place-content:center;flex:none;width:16px;height:16px;border-radius:50%;border:1px solid #a8917e}.option.multi::before{border-radius:4px}.option.selected{border-color:var(--heat);background:#362316}.option.selected::before{content:'✓';color:#251205;background:var(--heat);border-color:var(--heat);font-size:.8rem;font-weight:850}.option[aria-disabled=true]{color:#a89a8c}.selection{margin-top:.6rem;color:var(--amber)}.privacy-note{margin:1rem 0 .5rem}.text-input{width:100%;padding:.75rem;font:inherit;color:var(--fg);background:#0e0a08;border:1px solid #79604d;border-radius:8px;min-height:90px;resize:vertical}.text-count{font-size:.77rem}.scan-nav{position:sticky;bottom:0;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:.4rem;background:#100d0b;border:1px solid var(--line);border-radius:12px;padding:8px;margin-top:.75rem;box-shadow:0 -5px 24px #0005}.scan-nav .quiet{padding:.6rem}.scan-nav span#questionCount{color:var(--muted);font:.74rem var(--mono);text-align:center}.shift-card{margin:.75rem 0;border-top:3px solid var(--heat)}.card-meta{color:var(--muted);letter-spacing:.05em}.card-meta b{color:var(--heat);white-space:nowrap}.shift-card h1{margin:1rem 0 .8rem;font-size:clamp(2.05rem,4.6vw,3.7rem);max-width:23ch}.shift-card p{max-width:60ch;font-size:clamp(1rem,1.5vw,1.18rem)}.test-line{margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--line)}.test-line small{display:block;margin-bottom:5px}.keep{padding:1rem 0}.keep h2{font-size:1.5rem}.keep p,#contact p{font-size:.9rem;margin:.35rem 0}.actions,.bottom-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin:.75rem 0}.bottom-actions{justify-content:space-between}#saveStatus{font-size:.9rem;color:var(--amber)}details,#contact,#safetyRoute{border-top:1px solid var(--line);padding:1rem 0}summary,#contact a{min-height:44px;align-content:center;color:var(--fg);font-weight:650}#contact a{display:inline-flex;align-items:center;text-underline-offset:4px}#snapshotBlocks{display:grid;grid-template-columns:1fr 1fr;gap:12px}.snapshot-block{padding:15px;border:1px solid var(--line);border-radius:10px}.snapshot-block h3,#safetyRoute h3{margin:.5rem 0;font-size:1.2rem}.block-label,.candidate{font:.68rem var(--mono);color:var(--amber)}.snapshot-block ul{padding-left:1.2rem}.snapshot-block.full{grid-column:1/-1}
+@media(max-width:620px){header{min-height:57px;gap:.4rem}.edition{font-size:.64rem}#restartTop{font-size:.82rem;padding:.4rem}.options,#snapshotBlocks{grid-template-columns:1fr}.scan-nav{padding-bottom:max(8px,env(safe-area-inset-bottom));margin-inline:-5px}.scan-nav .primary-button{padding:.65rem .85rem}.scan-nav #questionCount{font-size:.65rem}.card-meta{font-size:.63rem}main{margin-top:1.15rem}.option{min-height:45px}.shift-card{padding:17px}.snapshot-block.full{grid-column:auto}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}@media print{html,body{background:white!important;color:black!important;color-scheme:light}header,footer,.skip-link,#welcome,#scan,#snapshot>*:not(.shift-card){display:none!important}main{width:100%;margin:0}.shift-card{background:white!important;color:black;border:1px solid #777}#resultTag,.card-meta b,.test-line small{color:#333}.card-meta b:before{content:'AI LAVA / '}}
+:root #planSteps{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:.75rem 0}#planSteps article{border:1px solid var(--line);border-radius:12px;padding:clamp(16px,2vw,24px);background:var(--panel)}#planSteps h2,#contact h2{font-size:1.4rem;margin:.45rem 0}#planSteps small,.owner b{font:600 .73rem var(--mono);letter-spacing:.06em;color:var(--heat)}#planSteps p{color:var(--muted)}#implementation{grid-column:1/-1}.shift-card .owner{font-size:.95rem;background:#312319;border-radius:7px;margin-top:1rem;padding:.65rem}.owner b{display:block;margin-bottom:.25rem}.mail-link{margin-top:.7rem}@media(max-width:620px){:root #planSteps{grid-template-columns:1fr}}@media print{:root #snapshot>#planSteps{display:grid!important}#planSteps article,.shift-card .owner{background:white!important;color:black}#planSteps small,#planSteps p,.owner b{color:#333}.shift-card,#planSteps article{break-inside:avoid}}
+</style></head>
+<body><a class="skip-link" href="#app">Skip to the scan</a><header><a class="brand" href="/" aria-label="AI Lava home"><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true" focusable="false"><path fill="#ff8142" d="M0 27 12 4h6l14 23H21l-5-9-5 9z"/><path fill="#ffbf70" d="m6 28 10-16-3-6L0 28z"/></svg> AI LAVA</a><span class="edition">FIELD TOOLS / 01</span><button id="restartTop" class="quiet" hidden>Start over</button></header>
+<main id="app" tabindex="-1"><section id="welcome"><p class="eyebrow"><i></i> Operator opportunity scan</p><h1 id="welcomeTitle" tabindex="-1">What follows you <em>home?</em></h1><p class="lede">Pick the pressure that keeps coming up at your restaurant. Leave with a plan for the next shift, the next week and day 30.</p><button id="beginButton" class="primary-button">Begin the scan →</button><p class="small">5 to 7 minutes · Free plan PDF · No email needed</p><div class="intro-note"><b>Just this tab.</b> No uploads or credentials. Your answers disappear when the session ends. You choose whether to save your plan.</div><p class="small">An operating reflection, not legal, HR, safety, financial or compliance advice.</p></section>
+<section id="scan" hidden><div class="journey"><span id="stageKicker" class="eyebrow"></span><span id="stageName"></span></div><div id="stageDots" aria-hidden="true"></div><article id="questionCard"></article><nav class="scan-nav" aria-label="Question navigation"><button id="backButton" class="quiet">← Back</button><span id="questionCount"></span><button id="nextButton" class="primary-button">Continue →</button></nav></section>
+<section id="snapshot" hidden aria-labelledby="snapshotTitle"><p class="eyebrow"><i></i> Operator field note <span>/ 01</span></p><article class="shift-card"><div class="card-meta"><span id="resultTag"></span><b>01 / FIRST SHIFT</b></div><h1 id="snapshotTitle" tabindex="-1"></h1><p id="snapshotIntro"></p><div class="test-line"><small id="testLabel">Next shift / what to look for</small><p id="testText"></p></div><p class="owner"><b>Suggested owner</b> <span id="planOwner"></span></p></article><section id="planSteps" aria-label="Your operating plan"><article><small>02 / NEXT WEEK</small><h2 id="weekTitle"></h2><p id="weekAction"></p></article><article><small>03 / DAY 30</small><h2 id="monthTitle"></h2><p id="monthAction"></p></article><article id="implementation"><small>HOW AI LAVA COULD HELP</small><h2>What we could build with you</h2><p id="supportPlan"></p></article></section><section class="keep"><div><h2>Keep your plan.</h2><p>The full plan, without your written answers or contact details.</p></div><div class="actions"><button id="saveButton" class="primary-button">Download my plan (PDF) ↓</button><button id="printButton" class="secondary">Print instead</button></div><span id="saveStatus" role="status" aria-live="polite"></span></section><div id="safetyRoute" hidden></div><details id="context"><summary>Read the thinking behind this card</summary><div id="snapshotBlocks"></div></details><section id="contact" aria-labelledby="contactTitle"><p class="eyebrow">Optional</p><h2 id="contactTitle">Want to talk the plan through?</h2><p>Your plan is complete without this. If you would like help, you can email AI Lava yourself.</p><div class="mail-link"><a id="mailLink">Email AI Lava</a><p>Opens your own email app. Nothing is sent automatically, and your scan answers are never attached.</p></div></section><div class="bottom-actions"><button id="editButton" class="quiet">← Review answers</button><button id="restartButton" class="quiet">Take it again</button></div></section><noscript>This private scan needs JavaScript. Open this page in a browser with JavaScript enabled.</noscript></main><footer>AI LAVA <span>Built for restaurant operators</span></footer><script>"use strict";
 
-  <main id="app" class="scan-main" tabindex="-1">
-    <section id="welcome" class="welcome panel" aria-labelledby="welcomeTitle">
-      <div class="eyebrow">A thoughtful 5-7 minute reflection</div>
-      <h1 id="welcomeTitle">What deserves your attention <em>right now?</em></h1>
-      <p class="lede">Name the recurring pressure your restaurant group keeps discussing but has not permanently fixed. We will reflect the pattern, protect what already works, and suggest one small question worth testing.</p>
-      <div class="promise-grid" aria-label="What to expect">
-        <div><span>01</span><strong>One step at a time</strong><small>No giant intake form</small></div>
-        <div><span>02</span><strong>Your context leads</strong><small>No grading or diagnosis</small></div>
-        <div><span>03</span><strong>A useful snapshot</strong><small>No uploads or credentials</small></div>
-      </div>
-      <button id="beginButton" class="primary-button" type="button">Begin the scan <span aria-hidden="true">&rarr;</span></button>
-      <p class="fine-print">This is a hypothesis-building tool, not legal, HR, safety, financial, or compliance advice. Your answers stay in this browser tab and disappear when the session ends.</p>
-      <div id="fixturePanel" class="fixture-panel" hidden>
-        <p><strong>TEST journeys</strong> &mdash; populate a synthetic path:</p>
-        <div id="fixtureButtons" class="fixture-buttons"></div>
-      </div>
-    </section>
+const MAX_QUESTIONS = 14;
+const MAX_MODIFIERS = 2;
 
-    <section id="scan" class="scan" hidden aria-live="polite">
-      <div class="journey-header">
-        <div>
-          <span id="stageKicker" class="eyebrow">Stage 1 of 5</span>
-          <h2 id="stageName">You</h2>
-        </div>
-        <div id="stageDots" class="stage-dots" aria-label="Scan progress"></div>
-      </div>
-      <div id="questionCard" class="question-card panel"></div>
-      <nav class="scan-nav" aria-label="Question navigation">
-        <button id="backButton" class="secondary-button" type="button">&larr; Back</button>
-        <span id="questionCount" aria-live="polite"></span>
-        <button id="nextButton" class="primary-button" type="button">Continue <span aria-hidden="true">&rarr;</span></button>
-      </nav>
-    </section>
+const STAGES = ["You", "The Pain", "The Pattern", "The Team", "The Opportunity"];
+const $ = (selector) => document.querySelector(selector);
+const option = (value, label = value) => ({ value, label });
 
-    <section id="snapshot" class="snapshot" hidden aria-labelledby="snapshotTitle">
-      <div class="snapshot-hero panel">
-        <div>
-          <span class="eyebrow">Your Opportunity Snapshot</span>
-          <h1 id="snapshotTitle" tabindex="-1">A clearer place to begin.</h1>
-          <p id="snapshotIntro" class="lede"></p>
-        </div>
-        <div class="snapshot-seal" aria-hidden="true"><span>ONE</span><b>small</b><span>MOVE</span></div>
-      </div>
-      <div id="safetyRoute" class="safety-route panel" hidden></div>
-      <div id="snapshotBlocks" class="snapshot-grid"></div>
-      <div class="snapshot-footer panel">
-        <div><span class="eyebrow">A reflection, not a verdict</span><p>This snapshot uses only the choices in this session. It does not diagnose your operation or promise an outcome.</p></div>
-        <button id="restartButton" class="secondary-button" type="button">Take it again</button>
-      </div>
-    </section>
-  </main>
+const PAINS = {
+  financial: "numbers that arrive too late or cannot be trusted",
+  labor: "labor and scheduling surprises",
+  inventory: "an unreliable food-cost and inventory foundation",
+  admin: "manager reporting and administrative burden",
+  accountability: "follow-through that breaks after issues are identified",
+  guest: "repeat guest issues and inconsistent recovery",
+  sales: "valuable sales and event opportunities falling through the cracks",
+  systems: "too many systems and no clear operating picture",
+  strong: "finding the next opportunity in an already strong operation",
+  other: "a recurring operating issue that does not fit a standard category"
+};
 
-  <footer class="scan-footer"><span>AI Lava</span><span>Protect what works. Remove friction. Find the next move.</span></footer>
-  <script src="scan-app.js"></script>
-</body>
-</html>
+const SCENARIOS = {
+  financial: { name: "Financial visibility & reporting", theme: "You may not need another report. The opportunity may be trusted definitions, exception-first visibility, and a clear action path.", milestone: "Agree on one trusted definition and use it to produce one decision-ready view.", questions: [
+    ["fin_reports", "Which reports deserve the most trust?", "Choose up to two.", ["Sales", "Labor", "P&L", "Cash", "Inventory", "Discounts, voids & comps"], "multi", 2],
+    ["fin_frequency", "How often do reports arrive late, conflict, or need manual reconciliation?", "", ["Rarely", "Monthly", "Weekly", "Daily"]],
+    ["fin_after", "What usually happens after the report arrives?", "", ["A decision or action", "Discussion only", "More investigation", "The next step is unclear"]],
+    ["fin_pain", "Which friction costs the most attention?", "", ["Not seeing risk early", "Not trusting totals", "Too much detail", "No ownership after the signal"]]
+  ] },
+  labor: { name: "Labor, scheduling & overtime", theme: "The opportunity may be earlier visibility and manager-owned correction—not simply cutting hours.", milestone: "Agree on one labor exception and context standard across all locations.", questions: [
+    ["labor_primary", "Where does labor create the most pressure?", "", ["Overtime", "Schedule versus demand", "Last-minute staffing", "Payroll corrections", "Manager time", "Inconsistent location practices"]],
+    ["labor_when", "When do you usually learn about the issue?", "", ["Before schedule publish", "Before service", "After the week", "At payroll", "At period close"]],
+    ["labor_view", "Do managers see sales demand and labor expectations together?", "", ["Always", "Sometimes", "Rarely"]],
+    ["labor_result", "What would matter most?", "", ["Earlier warning", "Better schedule discipline", "Fewer corrections", "Fairer context", "Less owner involvement"]]
+  ] },
+  inventory: { name: "Inventory, recipes & margin", theme: "Before searching for margin leaks, the first opportunity may be establishing a trustworthy cost foundation.", milestone: "Reconcile one representative inventory category from purchase unit through recipe usage.", questions: [
+    ["inv_foundation", "Which part of the cost foundation feels weakest?", "", ["Count discipline", "Invoice accuracy", "Recipe cards", "Yields", "Unit conversions", "Pricing", "Waste", "Purchasing"]],
+    ["inv_schedule", "How consistently are inventories completed on schedule?", "", ["Consistently", "Usually", "Inconsistently", "Rarely"]],
+    ["inv_recipe", "Are recipe costs current and used in decisions?", "", ["Yes", "Partly", "No", "Unsure"]],
+    ["inv_result", "Which result would be most useful?", "", ["Trustworthy food cost", "Better menu decisions", "Purchasing control", "Clearer accountability", "Less admin"]]
+  ] },
+  admin: { name: "Manager administrative burden", theme: "The first win may be removing administrative friction so managers can return to guests and teams.", milestone: "Remove or simplify one recurring report and measure the manager time returned.", questions: [
+    ["admin_time", "About how many hours does a manager spend each week on reporting, searching, and routine admin?", "A directional range is enough.", ["Under 3 hours", "3\u20135 hours", "6\u201310 hours", "More than 10 hours", "Unsure"]],
+    ["admin_burden", "What creates the largest burden?", "", ["Reports", "Scheduling", "Payroll inputs", "Inventory", "Meetings", "Email", "Approvals", "Guest follow-up"]],
+    ["admin_repeat", "Where is work repeated most often?", "", ["Across locations", "Across systems", "Between managers and leaders", "In several reports", "It is unclear"]],
+    ["admin_return", "What would managers do with five returned hours?", "", ["Spend time with guests", "Coach the team", "Protect standards", "Build sales", "Plan ahead", "Improve personal sustainability"]]
+  ] },
+  accountability: { name: "Accountability & follow-through", theme: "The opportunity may be consistent, transparent accountability that feels less personal and gives managers more autonomy.", milestone: "Give every aged action one owner, one deadline, and visible proof of completion.", questions: [
+    ["acct_origin", "Where do commitments usually begin?", "", ["Meetings", "Email", "Manager logs", "Projects", "Texts or chat", "Reports"]],
+    ["acct_complete", "How often does an action have an owner, deadline, proof, and escalation path?", "", ["Almost always", "Usually", "Sometimes", "Rarely"]],
+    ["acct_open", "Why do items tend to remain open?", "", ["Unclear owner", "Priority conflict", "No authority", "No follow-up", "Weak proof", "Too many tools"]],
+    ["acct_experience", "How do managers experience accountability today?", "", ["Clear", "Inconsistent", "Personal or defensive", "Unclear"]]
+  ] },
+  guest: { name: "Guest experience & recovery", theme: "The opportunity may be connecting individual recovery with repeat-pattern learning\u2014without drowning managers in alerts.", milestone: "Choose one repeat guest signal, assign an owner, and agree when it deserves escalation.", questions: [
+    ["guest_signals", "Where do guest signals live today?", "Choose up to two.", ["Reviews", "Surveys", "Email", "Reservations", "Manager notes", "Support tickets", "Several places"], "multi", 2],
+    ["guest_speed", "How quickly are serious issues owned?", "", ["Same shift", "Within 24 hours", "Inconsistently", "It is unclear"]],
+    ["guest_themes", "Are repeat themes identified across locations?", "", ["Consistently", "Sometimes", "Rarely"]],
+    ["guest_result", "What would matter most?", "", ["Faster recovery", "Repeat-theme visibility", "Clearer ownership", "Manager coaching", "Protecting hospitality time"]]
+  ] },
+  sales: { name: "Sales, events & revenue follow-through", theme: "The opportunity may be less about generating more leads and more about protecting valuable opportunities already present.", milestone: "Give every qualified opportunity a next action, owner, and due date.", questions: [
+    ["sales_leak", "Where does the most valuable opportunity leak occur?", "", ["Missed inquiries", "Slow responses", "No next step", "Stale proposals", "Weak handoff", "Unclear source performance"]],
+    ["sales_home", "Where do leads live today?", "", ["CRM", "Email", "Events platform", "Spreadsheets", "Several places"]],
+    ["sales_assigned", "Is each qualified opportunity assigned with a next action and due date?", "", ["Yes", "Mostly", "Inconsistently", "No"]],
+    ["sales_result", "What would create the most value?", "", ["Response speed", "Ownership", "Conversion visibility", "Follow-up consistency", "Forecast clarity"]]
+  ] },
+  systems: { name: "Fragmented systems & executive overload", theme: "The business may not need a platform replacement. It may need a decision layer across the tools already in place.", milestone: "Reconcile one operating week and produce one five-item decision queue.", questions: [
+    ["sys_count", "How many systems must leadership consult for a normal operating read?", "", ["1\u20133", "4\u20136", "7\u201310", "11+"]],
+    ["sys_hard", "What is hardest about assembling the picture?", "", ["Finding data", "Reconciling it", "Knowing what matters", "Assigning action", "Tracking closure"]],
+    ["sys_defs", "Are important definitions consistent across systems?", "", ["Yes", "Partly", "No", "Unsure"]],
+    ["sys_help", "What would help leadership most?", "", ["One brief", "A decision queue", "Exception alerts", "Action routing", "Automated reconciliation"]]
+  ] },
+  strong: { name: "A strong operation seeking leverage", theme: "The opportunity is not repair. It may be protecting strengths while finding hidden leverage and returning leadership time.", milestone: "Identify one high-value decision to delegate with clear boundaries and proof.", questions: [
+    ["strong_protect", "What works especially well and must be protected?", "", ["Guest loyalty", "Team culture", "Manager ownership", "Operational consistency", "Financial discipline", "Growth momentum"]],
+    ["strong_value", "Where might untapped value be hiding?", "", ["Pricing", "Menu", "Labor deployment", "Guest loyalty", "Sales", "Manager development", "Automation", "Growth"]],
+    ["strong_effort", "Which recurring effort may no longer earn its keep?", "", ["A report", "A meeting", "An approval", "A manual handoff", "A reconciliation", "Unsure"]],
+    ["strong_hours", "Where would five more leadership hours create the most value?", "", ["Growth", "Manager development", "Guest experience", "Strategic planning", "Concept development"]]
+  ] },
+  other: { name: "Your recurring operating pattern", theme: "Your language should lead. The opportunity is to bound the recurring pattern before forcing it into a category.", milestone: "Agree on one observable situation, its frequency, and one meaningful sign of movement.", questions: [
+    ["other_person", "Who experiences this recurring situation most?", "", ["Owners or executives", "Operations leaders", "Managers", "Frontline team", "Guests", "Several groups"]],
+    ["other_frequency", "How often does it occur?", "", ["Daily", "Weekly", "Monthly", "Occasionally", "It is unclear"]],
+    ["other_consequence", "Which consequence matters most?", "", ["Lost time", "Uncertain decisions", "Financial performance", "Guest experience", "Team energy", "Missed growth"]],
+    ["other_tried", "What best describes what has already been tried?", "", ["A process change", "A new tool", "More reporting", "More meetings", "Informal coaching", "Nothing structured yet"]]
+  ] }
+};
+
+const CORE = [
+  { id:"role", stage:0, title:"Which description is closest to your role?", options:[option("owner","Owner / Founder"),option("ceo","CEO / President"),option("ops","COO / VP of Operations"),option("director","Regional / Director of Operations"),option("finance","Finance leader"),option("gm","General Manager"),option("other","Other")] },
+  { id:"locations", stage:0, title:"What are you operating today?", options:["1 location","2\u20133 locations","4\u20136 locations","7\u201310 locations","11+ locations"].map(x=>option(x)) },
+  { id:"pain", stage:1, title:"What is the problem you keep carrying home?", help:"Choose the one recurring issue the business has discussed but has not permanently fixed.", options:Object.entries(PAINS).map(([value,label])=>option(value,label.charAt(0).toUpperCase()+label.slice(1))) },
+  { id:"consequence", stage:1, title:"What does this recurring issue take away?", help:"Choose up to two.", type:"multi", max:2, options:["Time","Confidence in decisions","Peace of mind","Financial performance","Guest experience","Team morale","Manager development","Growth opportunities","Personal energy"].map(x=>option(x)) },
+  { id:"desired", stage:4, title:"If this were meaningfully under control 30 days from now, what would feel different?", options:["I would know what deserves my attention","Reports would arrive on time and reconcile","Managers would have clearer ownership","Fewer issues would need senior intervention","Managers would have more guest and team time","We would stop repeating the same conversations","We would see exceptions earlier","More opportunities would become visible"].map(x=>option(x)) },
+  { id:"constraint", stage:3, title:"What has prevented this from being solved so far?", options:["We do not have reliable information","Information exists but is scattered","No one clearly owns the outcome","Managers lack time or authority","The process is inconsistent across locations","We tried a solution, but it did not hold","The issue competes with too many other priorities","We do not yet understand the root cause"].map(x=>option(x)) },
+  { id:"readiness", stage:4, title:"Which statement best describes where you are now?", options:["Ready to assess and act","Ready to understand the opportunity first","Interested, but need internal alignment","Exploring with no current timeline"].map(x=>option(x)) }
+];
+
+const MODIFIERS = {
+  emotional_clarity:{ id:"mod_emotional", optional:true, title:"What happens in a normal week that makes this feel heavy?", type:"text", privacy:true, help:"Keep it general. Do not include names, personal information, confidential records, credentials, or exact financial details." },
+  financial_claim:{ id:"mod_financial", title:"What currently supports the financial impact you have in mind?", options:["A reconciled report","A directional estimate","Experience or intuition","Unsure"].map(x=>option(x)) },
+  defensive_culture:{ id:"mod_fair", title:"What would make a new process feel fair and useful to managers?", options:["Agreed definitions","Ability to add context","Consistent thresholds","Manager-selected signals","Clearer authority","Less admin work"].map(x=>option(x)) },
+  no_sponsor:{ id:"mod_sponsor", title:"Who would need to believe this deserves attention before change could move?", options:["Owner or founder","Executive team","Operations leader","Finance leader","Another internal sponsor","Unsure"].map(x=>option(x)) },
+  immediate_urgency:{ id:"mod_regulated", title:"Is there a safety, legal, payroll, employee-relations, cybersecurity, or other regulated concern involved?", options:[option("yes","Yes or possibly"),option("no","No")] },
+  wants_surveillance:{ outputOnly:true },
+  wants_automation:{ id:"mod_automation", title:"Which decision or repetitive action should automation improve?", options:["Knowing what deserves attention","Routing a clear next action","Removing repeated data entry","Reconciling approved information","Tracking commitments and outcomes","We have not defined it yet"].map(x=>option(x)) },
+  strong_fit:{ outputOnly:true }
+};
+
+let state = { answers:{}, index:0, sequence:[] };
+
+function detectModifiers(){
+  const a=state.answers, detail=[a.detail,a.mod_emotional,a.role_detail].filter(Boolean).join(" ").toLowerCase(), mods=[];
+  if ((a.consequence||[]).some(x=>["Peace of mind","Personal energy"].includes(x)) && !String(a.detail||"").trim()) mods.push("emotional_clarity");
+  if ((a.consequence||[]).includes("Financial performance") && /[$\u20ac\u00a3]|\b\d+(?:[.,]\d+)?\s*(?:%|percent|thousand|million|k|m)\b/i.test(a.detail||"")) mods.push("financial_claim");
+  if (a.acct_experience==="Personal or defensive") mods.push("defensive_culture");
+  if (["gm","other"].includes(a.role) && a.readiness==="Interested, but need internal alignment") mods.push("no_sponsor");
+  if (/urgent|immediate|safety|legal|payroll|employee.relation|cyber|regulated/i.test(detail)) mods.push("immediate_urgency");
+  if (/surveil|secretly track|monitor employees|score employees|individual tracking|punitive/i.test(detail)) mods.push("wants_surveillance");
+  if (/integrat|automat|api|connect the systems/i.test(detail)) mods.push("wants_automation");
+  if (["owner","ceo","ops","director"].includes(a.role) && a.readiness==="Ready to assess and act" && a.pain && a.pain!=="other") mods.push("strong_fit");
+  return [...new Set(mods)];
+}
+
+function q(id,title,options,stage=2,type="single",max=1,extra={}){return{id,title,options:(options||[]).map(x=>typeof x==="string"?option(x):x),stage,type,max,...extra}}
+function buildSequence(){
+  const a=state.answers, seq=[];
+  seq.push({...CORE[0]});
+  if (a.role==="other") seq.push(q("role_detail","How would you describe your role in a few words?",[],0,"text",1,{optional:true,privacy:true,help:"Keep it general. Do not include names, contact information, or other personal details."}));
+  seq.push({...CORE[1]});
+  if (a.locations && a.locations!=="1 location") seq.push(q("concepts","How many distinct concepts or brands?",["1","2","3\u20134","5+"],0));
+  seq.push({...CORE[2]});
+  seq.push({...CORE[3]});
+  if (a.pain && SCENARIOS[a.pain]) SCENARIOS[a.pain].questions.forEach(raw=>seq.push(q(raw[0],raw[1],raw[3],2,raw[4]||"single",raw[5]||1,{help:raw[2]})));
+  seq.push({...CORE[5]},{...CORE[4]},{...CORE[6]});
+  const remaining=Math.max(0,MAX_QUESTIONS-seq.length);
+  const questionMods=[...new Set([...(detectModifiers().includes("immediate_urgency")?["immediate_urgency"]:[]),...detectModifiers()])].filter(m=>MODIFIERS[m]&&!MODIFIERS[m].outputOnly).slice(0,Math.min(MAX_MODIFIERS,remaining));
+  const natural=detectModifiers(); questionMods.sort((x,y)=>natural.indexOf(x)-natural.indexOf(y));
+  questionMods.forEach(m=>seq.push({...MODIFIERS[m],stage:4,modifier:m}));
+  if(seq.length>MAX_QUESTIONS) seq.splice(MAX_QUESTIONS);
+  state.sequence=seq;
+}
+
+function start(){ state.index=0; buildSequence(); $("#welcome").hidden=true; $("#snapshot").hidden=true; $("#scan").hidden=false; $("#restartTop").hidden=false; render(); }
+function clearFrom(index){
+  const keep=new Set(state.sequence.slice(0,index+1).map(x=>x.id)); if(keep.has("pain"))keep.add("detail");
+  for(const k of Object.keys(state.answers))if(!keep.has(k))delete state.answers[k];
+}
+function clearIncompatible(){const ids=new Set(state.sequence.map(x=>x.id)); for(const k of Object.keys(state.answers))if(k!=="detail"&&!ids.has(k))delete state.answers[k]}
+function choose(value){
+  const q=state.sequence[state.index], old=state.answers[q.id];
+  if(q.type==="multi"){const v=old||[];if(!v.includes(value)&&v.length>=q.max)return;state.answers[q.id]=v.includes(value)?v.filter(x=>x!==value):[...v,value]}
+  else state.answers[q.id]=value;
+  if(JSON.stringify(old)!==JSON.stringify(state.answers[q.id]))clearFrom(state.index);
+  refreshControls();
+}
+function currentValid(){const item=state.sequence[state.index],v=state.answers[item.id];if(item.optional)return true;if(item.type==="text")return typeof v==="string"&&v.trim().length>0;if(item.type==="multi")return Array.isArray(v)&&v.length>0&&v.length<=item.max;return Boolean(v)}
+function next(){const item=state.sequence[state.index];if(!currentValid())return;
+  if(item.type==="text")state.answers[item.id]=redact($("#textAnswer").value.trim());
+  if(item.id==="pain")state.answers.detail=redact($("#detailAnswer").value.trim());
+  if(item.id==="mod_emotional" && state.index+1===MAX_QUESTIONS && detectModifiers().includes("immediate_urgency") && !state.answers.mod_regulated){showSnapshot(true);return}
+  buildSequence();clearIncompatible();
+  // A late free-text safety cue can insert a routing question before this question.
+  if(item.id==="mod_regulated" && state.answers.mod_regulated==="yes"){showSnapshot(true);return}
+  const pos=state.sequence.findIndex(x=>x.id===item.id);
+  const missing=state.sequence.findIndex(x=>x.id==="mod_regulated"&&!state.answers.mod_regulated);
+  if(missing!==-1&&(pos===-1||missing<=pos)){state.index=missing;render();return}
+  if(pos<0||pos===state.sequence.length-1){showSnapshot(false);return}
+  state.index=pos+1;render();
+}
+function back(){if(state.index>0){state.index--;render()}else showWelcome()}
+function showWelcome(){ $("#scan").hidden=true;$("#snapshot").hidden=true;$("#welcome").hidden=false;$("#restartTop").hidden=!Object.keys(state.answers).length;$("#beginButton").textContent=Object.keys(state.answers).length?"Continue the scan →":"Begin the scan →";$("#welcomeTitle").focus();window.scrollTo(0,0)}
+function refreshControls(){const item=state.sequence[state.index],v=state.answers[item.id],multi=item.type==="multi",list=[...document.querySelectorAll(".option")];
+  for(const [i,el] of list.entries()){const on=multi?(v||[]).includes(el.dataset.value):v===el.dataset.value;el.classList.toggle("selected",on);el.setAttribute("aria-checked",String(on));if(multi)el.setAttribute("aria-disabled",String(!on&&(v||[]).length>=item.max));else el.tabIndex=on||(!v&&i===0)?0:-1}
+  if(multi)$(".selection").textContent=`${(v||[]).length} of ${item.max} selected`;
+  // Preview adaptive routing without replacing the current card or moving focus.
+  const saved=state.sequence;buildSequence();const upcoming=state.sequence, pos=upcoming.findIndex(x=>x.id===item.id), needsRoute=upcoming.some(x=>x.id==="mod_regulated")&&!state.answers.mod_regulated&&item.id!=="mod_regulated";
+  const safetyEnd=(item.id==="mod_regulated"&&state.answers.mod_regulated==="yes")||(item.id==="mod_emotional"&&state.index+1===MAX_QUESTIONS&&needsRoute);const last=(pos===upcoming.length-1&&!needsRoute)||safetyEnd;state.sequence=saved;
+  $("#questionCount").textContent=last?"Last step":`Step ${state.index+1}`;$("#nextButton").textContent=last?(safetyEnd?"See guidance →":"See my plan →"):"Continue →";$("#nextButton").disabled=!currentValid();
+}
+function render(){buildSequence();const item=state.sequence[state.index],stage=item.stage??2;$("#stageKicker").textContent=`Stage ${stage+1} of 5`;$("#stageName").textContent=STAGES[stage];$("#stageDots").innerHTML=STAGES.map((_,i)=>`<i class="${i<stage?"done":i===stage?"active":""}"></i>`).join("");
+ const title=item.id==="consequence"?roleConsequence():item.title;const multi=item.type==="multi";let control;
+ if(item.type==="text")control=`<p class="privacy-note">${escapeHtml(item.help)}</p><textarea id="textAnswer" autocomplete="off" maxlength="240" class="text-input" aria-label="${escapeHtml(title)}">${escapeHtml(state.answers[item.id]||"")}</textarea><p class="text-count">Optional · 240 characters maximum. Skip this if you prefer.</p>`;
+ else{control=`<div class="options" role="${multi?"group":"radiogroup"}" aria-labelledby="questionTitle">${item.options.map(o=>`<button type="button" role="${multi?"checkbox":"radio"}" aria-checked="false" class="option ${multi?"multi":""}" data-value="${escapeHtml(o.value)}">${escapeHtml(o.label)}</button>`).join("")}</div>${multi?'<p class="selection" role="status"></p>':''}`;
+ if(item.id==="pain")control+=`<p class="privacy-note"><label for="detailAnswer"><b>Optional context.</b> What makes this difficult?</label> Do not include names, contact details, records or exact figures.</p><textarea id="detailAnswer" class="text-input" autocomplete="off" maxlength="240">${escapeHtml(state.answers.detail||"")}</textarea>`}
+ $("#questionCard").dataset.question=item.id;$("#questionCard").innerHTML=`<span class="question-number">Question ${state.index+1}${item.optional?" / optional":""}</span><h3 id="questionTitle" tabindex="-1">${escapeHtml(title)}</h3><p class="question-help">${escapeHtml(item.type==="text"?"Write a line or leave this blank.":item.help||"Choose one, then continue.")}</p>${control}`;
+ const options=[...document.querySelectorAll(".option")];options.forEach((el,i)=>{el.onclick=()=>choose(el.dataset.value);if(!multi)el.onkeydown=e=>{if(!["ArrowDown","ArrowUp","ArrowRight","ArrowLeft","Home","End"].includes(e.key))return;e.preventDefault();const j=e.key==="Home"?0:e.key==="End"?options.length-1:(i+(["ArrowDown","ArrowRight"].includes(e.key)?1:-1)+options.length)%options.length;options[j].focus();choose(options[j].dataset.value)}});
+ const text=$("#textAnswer")||$("#detailAnswer");if(text)text.oninput=()=>{clearFrom(state.index);state.answers[item.id==="pain"?"detail":item.id]=text.value;refreshControls()};refreshControls();$("#questionTitle").focus({preventScroll:true});window.scrollTo(0,0);
+}
+function roleConsequence(){const r=state.answers.role;if(["owner","ceo"].includes(r))return"What does this take away from you personally?";if(["ops","director"].includes(r))return"What does this prevent you and your managers from doing well?";if(r==="finance")return"What decisions become slower or less reliable because of this?";if(r==="gm")return"What does this take away from your team or guests?";return"What consequence matters most?"}
+
+function redact(text){
+  return String(text||"")
+    .replace(/\b[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}\b/gi,"[email redacted]")
+    .replace(/(?:\+?\d[\s().-]*){7,15}\d/g,"[phone redacted]")
+    .replace(/\b(?:sk|pk|api|token|secret|password)[-_]?[A-Za-z0-9_-]{8,}\b/gi,"[secret redacted]")
+    .replace(/\b(?:bearer\s+)[A-Za-z0-9._-]{8,}\b/gi,"[token redacted]")
+    .slice(0,240);
+}
+function escapeHtml(value){return String(value??"").replace(/[&<>'"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","'":"&#39;",'"':"&quot;"}[c]))}
+function humanList(xs){const a=(xs||[]).map(x=>x.toLowerCase());return a.length>1?`${a[0]} and ${a[1]}`:a[0]||"leadership attention"}
+function snapshotData(safety){
+  const a=state.answers, scenario=SCENARIOS[a.pain]||SCENARIOS.other, mods=detectModifiers(), surveillance=mods.includes("wants_surveillance");
+  const detail=redact(a.detail||a.mod_emotional||"");
+  const heard=`You are carrying ${PAINS[a.pain]||PAINS.other}, and it appears to affect ${humanList(a.consequence)}.${detail?` In your words: "${detail}"`:""}`;
+  let stuck=`One possibility is ${(a.constraint||"the root constraint is not yet clear").toLowerCase()}. That is a hypothesis; we would need operating context and agreed information before treating it as a conclusion.`;
+  let strength=a.pain==="strong"?`You named ${String(a.strong_protect||"an existing strength").toLowerCase()} as something worth protecting.`:"Naming the recurring issue and the change you want is a useful first signal; not proof of maturity, but evidence that the pattern can be examined.";
+  let opportunity=scenario.theme, milestone=scenario.milestone;
+  if(surveillance){opportunity="Track commitments and operating outcomes, not people. Transparent accountability may fit; hidden individual surveillance does not.";milestone="Reframe the goal around a visible operating commitment, manager context, and proof of completion."}
+  const tests=questionIdeas(a.pain,surveillance).slice(0,3);
+  let next="Explore the snapshot with no pressure; clarify one question before deciding whether further work is useful.";
+  if(safety) next="Pause this scan and route the concern to the appropriate internal leader or qualified legal, HR, payroll, cybersecurity, safety, or other licensed support.";
+  else if(surveillance) next="AI Lava is not a fit if individual surveillance remains the goal. If the goal can become transparent, manager-informed accountability, begin with an alignment conversation.";
+  else if(mods.includes("no_sponsor")||a.readiness==="Interested, but need internal alignment") next="Hold a sponsor alignment conversation before any assessment or change effort.";
+  else if(a.readiness==="Ready to assess and act") next="A 30-minute Opportunity Conversation could test these questions and decide whether a tightly bounded assessment is useful.";
+  else if(a.readiness==="Ready to understand the opportunity first") next="Review this plan and its questions before choosing whether to continue.";
+  if(mods.includes("financial_claim")){const basis=a.mod_financial||"Unsure";stuck+=` Any financial impact discussed here should be treated as ${basis==="A reconciled report"?"supported by a stated reconciled source, still subject to validation":basis==="A directional estimate"?"directional":"unverified"}.`}
+  return{heard,stuck,strength,opportunity,milestone,tests,next,surveillance};
+}
+function questionIdeas(pain,surveillance){if(surveillance)return["Which operating commitments should be visible to everyone?","What context can managers add before escalation?","What proof shows an outcome is complete?"];return({financial:["Which metric definition can leadership agree on?","Where does reconciliation first break?","Which exception should trigger a named action?"],labor:["Can sales demand and labor expectations be seen together?","What makes an exception legitimate?","Which correction can managers own earlier?"],inventory:["Which foundation breaks first: counts, units, recipes, or invoices?","Can one category reconcile end to end?","Which definition must be trusted before margin conclusions?"],admin:["Which repeated update consumes the most manager time?","Can an approved report answer it already?","What would managers do with the first two hours returned?"],accountability:["Does every action have an owner, deadline, and proof?","Where is manager authority unclear?","Which escalation rule would feel consistent?"],guest:["Which repeat theme deserves cross-location visibility?","Who owns a serious issue in the same shift?","How does a recovery create operational learning?"],sales:["Does every qualified lead have a next action and due date?","Where does the handoff first lose momentum?","Which early signal predicts a stale opportunity?"],systems:["Which definitions conflict across systems?","What five exceptions actually deserve leadership attention?","Who should own the action after each signal?"],strong:["Which strength can scale without becoming brittle?","Which decision depends too heavily on one leader?","Where would five returned hours create new value?"],other:["What observable event defines the pattern?","How often does it occur?","What smallest result would count as learning?"]}[pain]||[])}
+
+// Export is an allowlist: only authored copy and enumerated option labels from this card.
+function shiftCard(a,safety,surveillance){
+ const pick=(key,fallback)=>{const opts=SCENARIOS[a.pain]?.questions.find(q=>q[0]===key)?.[3]||[];const vals=[a[key]].flat().filter(v=>opts.includes(v));return vals.length?vals.join(" and ").toLowerCase():fallback};
+ if(safety)return ["Appropriate routing","Pause the operating test.","Bring the concern to the internal lead responsible for safety, payroll, HR, legal or cybersecurity, as appropriate. Share only what they need through your approved channel.","Confirm who has accepted the handoff. Do not wait for the next shift if there is immediate danger."];
+ if(surveillance)return ["Accountability boundary","Track the handoff, not the person.","Do not collect hidden activity logs or score individuals. Ask the team to choose one visible handoff with an agreed owner, due time and definition of done.","At shift change, can both sides tell whether the handoff happened, without a personal score or private monitoring?"];
+ switch(a.pain){
+ case "financial":{const report=pick('fin_reports','sales');return ["Financial visibility","Reconcile one close.",`Take the last closed shift’s ${report} figures. Put the source total beside the manager’s report. Agree on the cutoff and what each total includes before anyone acts on a difference.`,"At the next close, have the closing lead reproduce that total using the agreed definition. Note the first mismatch or mark them matched."]}
+ case "labor":return ["Labor & scheduling","Mark one staffing exception.",`Put expected covers beside the roster before lineup. Circle one interval where ${pick('labor_primary','staffing')} could cause trouble. Give the shift lead a decision time, not a blanket hours-cut target.`,"At that time, compare actual demand with coverage. Note whether the lead could respond before service suffered."];
+ case "inventory":{const k=pick('inv_foundation','count discipline'),steps={'count discipline':'Have two people count one open case independently using the same unit.','invoice accuracy':'Match one delivered case to its invoice quantity and unit price.','recipe cards':'Weigh one actual portion beside the portion on its recipe card.',yields:'Weigh one batch before and after trim and compare the usable yield with the recipe.','unit conversions':'Convert one purchased case into the units used on its recipe card.',pricing:'Reprice one portion using its current invoice cost and standard yield.',waste:'Record the discarded quantity of one prep item in its recipe unit.',purchasing:'Compare the case size ordered with the case actually received.'};return ["Inventory & margin","Trace one kitchen item.",steps[k]+" Write down the unit next to each number.",k==='yields'?"On the next batch, divide usable weight after trim by weight before prep. Compare that usable yield with the recipe target and record the gap in percentage points.":"Repeat with the next delivery or prep batch. Does the difference persist when both sides use the same unit?"]}
+ case "admin":return ["Manager time","Cut one duplicate entry.",`During ${pick('admin_burden','reporting')}, have a manager mark the first detail they enter twice. With the recipient’s agreement, point the second update to the first record instead.`,"At handoff, ask the recipient to find that detail without calling the manager. Log the minutes saved, if any."];
+ case "accountability":return ["Follow-through","Close one loose commitment.",`Take one unfinished item from ${pick('acct_origin','manager logs')}. At lineup, agree who owns the outcome, when it is due and what observable change will count as done.`,"At handoff, can the incoming lead verify the change without asking who was supposed to do it?"];
+ case "guest":return ["Guest recovery","Follow one repeat complaint.",`Look in ${pick('guest_signals','manager notes')} for a recurring service issue. Without copying guest details, give the floor lead one recovery step to try before the next handoff.`,"At close, note whether the same issue recurred and whether the lead could resolve it on shift. Track the pattern, not the guest."];
+ case "sales":return ["Sales & events","Rescue one event inquiry.",`Open ${pick('sales_home','the inquiry list')} and choose one qualified inquiry with no dated next step. Agree who will follow up, by when, and what the guest is waiting for.`,"At the next sales handoff, can a second manager find the promised action and tell whether it happened?"];
+ case "systems":return ["Systems & decisions","Trace one decision across two tools.",`Pick the last shift decision delayed by ${pick('sys_hard','reconciling it')}. List its source, cutoff and owner on one line. Use the two existing tools; do not add a dashboard.`,"Ask the next shift lead to make that same call using the one-line note. Mark the first fact they still have to hunt for."];
+ case "strong":return ["Protect a strength","Give one decision to the shift lead.",`Pick a reversible decision about ${pick('strong_value','manager development')}. Tell the lead what they can decide alone and when to escalate. Name ${pick('strong_protect','team culture')} as the guardrail.`,"At close, ask which decision the lead made without waiting, and whether the guardrail held. Adjust the boundary before expanding it."];
+ default:return ["Recurring pattern","Catch the next occurrence.",`Ask someone who sees the impact on ${pick('other_person','managers')} to record just the trigger and the next handoff, without names. Use ${pick('other_consequence','lost time')} as the thing to watch.`,"At close, compare the note with what the incoming lead saw. If the pattern did not recur, leave the observation open."];
+ }}
+function operatingPlan(a,safety,surveillance){
+ const lower=(k,d)=>String(a[k]||d).toLowerCase();
+ if(safety)return ["Appropriate internal lead or qualified professional","Confirm the referral","Follow the responsible professional’s timing. Do not run an operating experiment or delay urgent care for this plan.","Check ownership, not case details","If the matter remains open, use the approved channel to confirm it still has an owner. Do not copy confidential material here.",""];
+ if(surveillance)return ["Shift lead with the team’s chosen representative","Walk through the handoff together","Let both shifts inspect the same task record, correct the context and agree what counts as complete. Do not record individuals’ activity.","Keep only the shared outcome","Review unresolved handoffs with the team. Stop if the record is being used to score people instead of fixing the process.",""];
+ const multi=a.locations!=="1 location",site=multi?"one pilot location":"your location",more=multi?"ask a second location to reproduce it before expanding":"ask a second shift lead to reproduce it before making it standard";
+ switch(a.pain){
+ case 'financial':{const reports=(a.fin_reports||['Sales']).join(' and ');const late=a.fin_frequency==='Daily'||a.fin_frequency==='Weekly';return ["Closing manager + finance lead","Make one close repeatable",`At ${site}, compare ${reports.toLowerCase()} in the source and report ${late?'at each close this week':'on two comparable closes'}. Log cutoff differences separately from unexplained gaps.`,"Keep a decision log",`Review the ${reports.toLowerCase()} exceptions after 30 days. Count unresolved differences and closes that led to a named action; ${more}.`, `We could map the approved ${reports.toLowerCase()} sources, write the cutoff definition with finance and prototype a close sheet that flags only differences for review.`]}
+ case 'labor':{const late=['After the week','At payroll','At period close'].includes(a.labor_when);return ["Scheduling manager + manager on duty","Move the decision earlier",`At ${site}, ${late?'add a coverage check before schedule publication instead of waiting until '+lower('labor_when','close'):'keep a second checkpoint immediately before service'}. Compare planned coverage with expected demand for the busiest half-hour.`,"Decide which warning earns its place",`For ${lower('labor_primary','staffing')}, compare the first and last week’s late adjustments alongside service gaps. Keep the checkpoint only if managers can act on it; ${more}.`,"We could prototype a roster-versus-demand view, agree the exception threshold with managers and write the shift lead’s response and override rules."]}
+ case 'inventory':{const k=lower('inv_foundation','count discipline');if(k==='yields')return ["Prep lead + chef","Log three comparable prep batches",`At ${site}, weigh the same ingredient before prep and after trim for three batches. Record actual usable yield beside ${a.inv_recipe==='Yes'?'the current recipe target':'a target the chef has verified'}. Note whether the trim method or ingredient specification differed.`,"Decide whether the recipe yield holds",`Compare the batch yields with the target over 30 days. If the gap repeats under the same prep method, have the chef reweigh a batch before revising the recipe; ${more}.`,"We could build a batch yield log that calculates usable yield from incoming and trimmed weights, shows the gap against the approved recipe, and gives the chef a short list of batches to recheck."];return ["Kitchen lead + receiver","Check the same item twice",`At ${site}, check ${k} on two batches or deliveries. ${a.inv_recipe==='Yes'?'Compare both to the current recipe card.':'Confirm the recipe quantity before treating any difference as margin loss.'}`,"Test the count-to-count bridge",`For the same item, compare purchases, usage and closing count across complete count cycles. Record any remaining differences related to ${k}; ${more}.`,"We could build a one-item purchase-to-recipe conversion sheet, map count units with the chef and flag quantities that do not reconcile."]}
+ case 'admin':return ["Manager who prepares the update + its recipient","Retire the second entry",`For ${lower('admin_burden','reports')}, trace one repeated value ${lower('admin_repeat','in several reports')}. Have its recipient use one agreed source for a week. Keep the original available as a fallback.`,"See where the time went",`Compare prep time before and after and ask whether managers actually got to ${lower('admin_return','coach the team')}. Restore the second update if the recipient missed a decision.`,"We could map both recipients and sources, prototype a single reusable handoff and run a timed comparison with the manager."];
+ case 'accountability':return ["Manager chairing the handoff","Repair the point where it stalls",`Take three commitments from ${lower('acct_origin','manager logs')}. ${a.acct_open==='No authority'?'Agree who may remove each blocker.':a.acct_open==='Weak proof'?'Agree what evidence will close each one.':'Assign a decision owner and an escalation time to each.'} Let managers add context before escalation.`,"Check overdue commitments, not staff",`Review overdue actions from ${lower('acct_origin','manager logs')} at two handoffs. Count those with visible closure and those still waiting for authority. Keep only fields the team used.`,"We could set up a shared commitment register with due times, manager context and visible closure checks, without employee scoring."];
+ case 'guest':return ["Floor manager + incoming lead","Agree when recovery changes hands",`Use the signals from ${(a.guest_signals||['manager notes']).join(' and ').toLowerCase()} to review two recent recoveries without guest identifiers. ${a.guest_speed==='Same shift'?'Check the resolution survives handoff.':'Name the lead who owns an unresolved issue before the shift ends.'}`,"See whether the theme repeats",`Group the month’s examples into repeat themes. Compare same-shift ownership and recurrences, then keep one change that supports ${lower('guest_result','faster recovery')}.`,"We could design an anonymized theme log, an on-shift escalation rule and a short recovery handoff for managers to pilot."];
+ case 'sales':return ["Events or sales lead","Give three inquiries a due time",`In ${lower('sales_home','the inquiry list')}, review three open inquiries affected by ${lower('sales_leak','slow responses')}. Mark the next promised action, deadline and fallback owner.`,"Check whether promises were kept",`Review every due action in that pilot, including overdue ones. For ${lower('sales_result','follow-up consistency')}, separate missed follow-ups from guests who chose not to book.`,"We could map inquiry stages in the existing tool, prototype a due-next list and define a handoff that keeps the promised response visible."];
+ case 'systems':return ["Operations lead + one source owner","Agree on a source of record",`At ${site}, follow one decision between the two tools. ${a.sys_defs==='Yes'?'Verify that cutoff times also match.':'Resolve one conflicting definition before combining the figures.'} List the person authorized to resolve a mismatch.`,"Keep only the decisions the view supports",`Pilot ${lower('sys_help','one brief')} for a month. Count decisions made directly from it and returns to source systems; retire a field that nobody used.`,"We could map approved source fields and cutoffs, prototype a read-only exception brief and document who checks discrepancies before action."];
+ case 'strong':return ["Operating lead + the manager taking the decision","Try a reversible delegation",`For ${lower('strong_value','manager development')}, replace one leadership intervention with a clear decision boundary. Ask whether ${lower('strong_effort','a report')} can be shortened without weakening ${lower('strong_protect','team culture')}.`,"Review the guardrail",`Compare escalations and manager-owned decisions from the first and last weeks. Ask what would put ${lower('strong_protect','team culture')} at risk; delegate further only if the team can protect it.`,"We could draft decision rights and escalation examples with managers, then review exceptions to identify the next safe delegation."];
+ default:return ["Shift lead + a representative of the affected group","Observe before changing the process",`At ${site}, keep a short tally of the trigger and handoff. You described it as ${lower('other_frequency','recurring')}; if it does not recur this week, do not infer a fix.`,"Compare one change against the tally",`Look at ${lower('other_consequence','lost time')} before and after one agreed handoff change. Record missed observations and decide with ${lower('other_person','managers')} whether to repeat, revise or stop.`,"We could help define an observable event, provide a no-names shift tally and review the first test with the people doing the handoff."];
+ }}
+let currentPlan=null;
+let currentCard=null;
+function showSnapshot(safety){
+  $("#scan").hidden=true;$("#welcome").hidden=true;$("#snapshot").hidden=false;$("#restartTop").hidden=false;const d=snapshotData(safety);
+  currentPlan=operatingPlan(state.answers,safety,d.surveillance);
+  ["#planOwner","#weekTitle","#weekAction","#monthTitle","#monthAction","#supportPlan"].forEach((s,i)=>$(s).textContent=currentPlan[i]);$("#implementation").hidden=safety||d.surveillance;
+  currentCard=shiftCard(state.answers,safety,d.surveillance);
+  ["#resultTag","#snapshotTitle","#snapshotIntro","#testText"].forEach((s,i)=>$(s).textContent=currentCard[i]);
+  $("#testLabel").textContent=safety?"Handoff check":"Next shift / what to look for";$("#contact").hidden=safety||d.surveillance;$("#context").open=false;$("#saveStatus").textContent="";
+  const safetyEl=$("#safetyRoute");safetyEl.hidden=!safety;if(safety)safetyEl.innerHTML=`<span class="block-label">Appropriate routing</span><h3>Pause the normal commercial flow.</h3><p>This may involve a regulated, safety, legal, payroll, employee-relations, or cybersecurity concern. AI Lava is not the responsible expert for that issue. Share only the minimum necessary information with the appropriate internal leader or qualified licensed professional. This scan does not provide legal, HR, safety, payroll, or cybersecurity advice.</p>`;
+  const blocks=safety?[
+    ["01 \u00b7 What we heard","A concern may require specialized or regulated support.",d.heard,"full"],
+    ["02 \u00b7 Recommended next step","Route before proceeding",d.next,"full"]
+  ]:[
+    ["01 \u00b7 What we heard","The pressure in view",d.heard,""],
+    ["02 \u00b7 Possible constraint","What may be keeping it stuck",d.stuck,""],
+    ["03 \u00b7 Strength","What is already working",d.strength,""],
+    ["04 \u00b7 Opportunity","A useful direction",d.opportunity,"opportunity"],
+    ["05 \u00b7 Questions worth testing","Stay curious, not certain",`<ul>${d.tests.map(x=>`<li>${escapeHtml(x)}</li>`).join("")}</ul>`,"full",true],
+    ["06 \u00b7 Candidate first move","Your smallest milestone",`<span class="candidate">CANDIDATE ;  NOT A PROMISE</span><p>${escapeHtml(d.milestone)}</p>`,"",true],
+    ["07 \u00b7 Next step","Keep the choice in your hands",d.next,"",false]
+  ];
+  $("#snapshotBlocks").innerHTML=blocks.map(b=>`<article class="snapshot-block ${b[3]}"><span class="block-label">${b[0]}</span><h3>${b[1]}</h3>${b[4]?b[2]:`<p>${escapeHtml(b[2])}</p>`}</article>`).join("");
+  $("#snapshotTitle").focus({preventScroll:true});window.scrollTo(0,0);
+}
+function reset(){currentPlan=null;currentCard=null;$("#questionCard").replaceChildren();$("#snapshotBlocks").replaceChildren();state={answers:{},index:0,sequence:[]};showWelcome()}
+
+$("#beginButton").addEventListener("click",start);$("#backButton").addEventListener("click",back);$("#nextButton").addEventListener("click",next);$("#restartButton").addEventListener("click",reset);$("#restartTop").addEventListener("click",reset);
+$("#editButton").onclick=()=>{state.index=0;$("#snapshot").hidden=true;$("#scan").hidden=false;render()};
+// Plain PDF 1.4. Standard built-in fonts: no font download, service or print dialog.
+// Only the same authored/choice-derived strings displayed in the plan are passed in.
+function planPdf(card,plan,checkLabel){
+ const [tag,title,move,test]=card,[owner,week,weekBody,month,monthBody,help]=plan;
+ const [W,H,L,R]=[612,792,42,570], width=R-L;let y=0,page=0,ops=[],streams=[];
+ const ink='0.10 0.08 0.07',muted='0.28 0.24 0.21',clay='0.55 0.22 0.07',orange='1 0.60 0.34';
+ const ctx=document.createElement('canvas').getContext('2d');
+ const chars={'‘':145,'’':146,'“':147,'”':148,'•':149,'–':150,'—':151,'…':133,'€':128,'→':62};
+ const hex=s=>Array.from(s,c=>(chars[c]??(c.codePointAt(0)<=255?c.charCodeAt(0):63)).toString(16).padStart(2,'0')).join('');
+ const text=(s,x,top,size,bold=false,color=ink)=>ops.push(`BT /${bold?'B':'R'} ${size} Tf ${color} rg 1 0 0 1 ${x} ${H-top} Tm <${hex(s)}> Tj ET`);
+ const rect=(x,top,w,h,color)=>ops.push(`${color} rg ${x} ${H-top-h} ${w} ${h} re f`);
+ const wrap=(s,size,bold=false)=>{ctx.font=`${bold?'bold':'normal'} ${size}px Arial, sans-serif`;let lines=[],line='';for(const word of s.split(/\s+/)){const trial=line?line+' '+word:word;if(line&&ctx.measureText(trial).width>width-8){lines.push(line);line=word}else line=trial}if(line)lines.push(line);return lines};
+ const begin=()=>{page++;ops=[];rect(0,0,W,H,'0.99 0.975 0.95');rect(0,0,W,59,ink);rect(0,59,W,3,orange);text('AI LAVA',L,37,16,true,'1 1 1');text('OPERATOR FIELD NOTES',R-142,36,11,true,'1 0.84 0.65');y=88};
+ const finish=()=>{rect(L,751,width,.7,'0.76 0.70 0.64');text('AI LAVA   /   PRIVATE OPERATING PLAN',L,769,9,true,muted);text(String(page),R-6,769,9,true,muted);streams.push(ops.join('\n')+'\n')};
+ const block=(label,head,body)=>{const hs=head?wrap(head,15,true):[],ps=wrap(body,12);const height=20+hs.length*19+ps.length*16+12;if(y+height>742){finish();begin()}text(label,L,y,9.5,true,clay);y+=19;for(const l of hs){text(l,L,y,15,true);y+=19}for(const l of ps){text(l,L,y,12,false,muted);y+=16}y+=12};
+ begin();text(tag.toUpperCase(),L,y,10,true,clay);y+=31;for(const l of wrap(title,25,true)){text(l,L,y,25,true);y+=29}y+=2;
+ block('01   /   FIRST SHIFT','',move);block(checkLabel.toUpperCase(),'',test);block('SUGGESTED OWNER','',owner);block('02   /   NEXT WEEK',week,weekBody);block('03   /   DAY 30',month,monthBody);if(help)block('HOW AI LAVA COULD HELP','',help);finish();
+ const objects=['','<< /Type /Catalog /Pages 2 0 R >>','', '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>','<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>'];const kids=[];
+ for(const stream of streams){const n=objects.length;kids.push(`${n} 0 R`);objects.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${W} ${H}] /Resources << /Font << /R 3 0 R /B 4 0 R >> >> /Contents ${n+1} 0 R >>`,`<< /Length ${stream.length} >>\nstream\n${stream}endstream`)}objects[2]=`<< /Type /Pages /Count ${kids.length} /Kids [${kids.join(' ')}] >>`;
+ let file='%PDF-1.4\n';const offsets=[0];for(let n=1;n<objects.length;n++){offsets.push(file.length);file+=`${n} 0 obj\n${objects[n]}\nendobj\n`}const start=file.length;file+=`xref\n0 ${objects.length}\n0000000000 65535 f \n`+offsets.slice(1).map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')+`trailer\n<< /Size ${objects.length} /Root 1 0 R >>\nstartxref\n${start}\n%%EOF\n`;
+ return new Blob([file],{type:'application/pdf'});
+}
+$("#saveButton").onclick=()=>{if(!currentCard||!currentPlan)return;const url=URL.createObjectURL(planPdf(currentCard,currentPlan,$("#testLabel").textContent));const link=document.createElement("a");link.href=url;link.download="ai-lava-operating-plan.pdf";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);$("#saveStatus").textContent="PDF requested. Check your browser’s downloads or PDF viewer."};
+$("#printButton").onclick=()=>window.print();
+// Optional contact link: assembled here so no address appears in the static markup. Navigation only on the visitor's own click.
+const mailLink=$("#mailLink"),mailAddress=["info","ai-lava.com"].join("@");mailLink.href="mailto:"+mailAddress;mailLink.textContent="Email "+mailAddress;
+</script></body></html>
